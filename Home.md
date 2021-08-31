@@ -1,0 +1,63 @@
+  - [ ] Connexion
+      - [x] Ajout d'un niveau de permission à la table
+      - [x] Ajout d'un object user à express + types
+      - [x] Ajout d'un objet user à socket.io + types
+      - [x] Gérer dynamiquement les permissions
+          - [x] Conserver le user en ram et checker les permissions à chaque requête
+          - [x] Lorsqu'un user est mis à jour, enlever tous ses event listeners, et les remettre
+      - [x] Panneau admin: afficher le nombre et la liste des personnes connectées
+      - [ ] Gérer les teams correctement
+          - [ ] Design de la page de connexion
+      - [ ] Envoyer les events de changement de permission
+      - [x] Grand refactor des types et des fichiers
+  - [ ] Messenger
+      - [ ] Ajouter les rooms
+      - [ ] Ajouter les différents types de message
+      - [ ] Afficher la mod view si les permissions sont ok
+      - [ ] Accepter deux types de message
+      - [ ] Logging
+      - [ ] Afficher les teams et les id INP-net
+      - [ ] Mod events
+      - [ ] Commandes
+          - [ ] ban def et ban temp
+          - [ ] whisper
+      - [ ] Cooldown
+      - [ ] Design
+      - [ ] Factoriser avec l'écran du boo
+      - [ ] Composant chat+télécommand
+      - [ ] Route chat seulement
+      - [ ] Route jeu seulement
+      - [ ] Tag une personne
+          - [ ] Highlight quand on se fait tag
+  - [ ] Quizz
+      - [ ] Schéma
+          - [ ] Réponses aléatoires
+          - [ ] Nombre de fois où la question est affichée
+          - [ ] Nombre de points de la question
+          - [ ] Thème
+      - [ ] Ecran d'attente
+      - [ ] Affichage de la question
+          - [ ] Sur l'écran du boo
+          - [ ] Sur les clients
+          - [ ] Notif sur le titre de la télécommande
+      - [ ] Réponse
+          - [ ] Réception des réponses
+          - [ ] Affichage du nombre de réponses
+      - [ ] Affichage du résultat
+          - [ ] Suspense
+          - [ ] Affichage du classement sur la réponse puis général
+      - [ ] Classement final
+          - [ ] Mode dernière question
+      - [ ] Animation et design
+      - [ ] Route jeu seul
+      - [ ] Composant admin pour
+          - [ ] Modifier l'ordre des questions
+          - [ ] Modifier les questions
+          - [ ] Pouvoir annuler une réponse
+          - [ ] Rechercher une question
+  - [ ] Admin
+      - [ ] Liste des connectés
+          - [ ] Faire une commande sur un utilisateur
+          - [ ] Recherche
+      - [ ] Rafraichir les équipes
+      - [ ] Design
