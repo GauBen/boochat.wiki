@@ -8,7 +8,7 @@
       - [x] Panneau admin: afficher le nombre et la liste des personnes connectées
       - [ ] Gérer les teams correctement
           - [x] Design de la page de connexion
-          - [ ] Seeding
+          - [x] Seeding
       - [ ] Envoyer les events de changement de permission
       - [x] Grand refactor des types et des fichiers
   - [ ] Messenger
@@ -62,3 +62,4 @@
           - [ ] Recherche
       - [ ] Rafraichir les équipes
       - [ ] Design
+  - [x] Docker
