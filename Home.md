@@ -7,7 +7,8 @@
           - [x] Lorsqu'un user est mis à jour, enlever tous ses event listeners, et les remettre
       - [x] Panneau admin: afficher le nombre et la liste des personnes connectées
       - [ ] Gérer les teams correctement
-          - [ ] Design de la page de connexion
+          - [x] Design de la page de connexion
+          - [ ] Seeding
       - [ ] Envoyer les events de changement de permission
       - [x] Grand refactor des types et des fichiers
   - [ ] Messenger
