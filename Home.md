@@ -13,7 +13,7 @@
       - [x] Grand refactor des types et des fichiers
   - [ ] Messenger
       - [ ] Ajouter les rooms
-      - [ ] Ajouter les différents types de message
+      - [x] Ajouter les différents types de message
       - [ ] Afficher la mod view si les permissions sont ok
       - [ ] Accepter deux types de message
       - [ ] Logging
