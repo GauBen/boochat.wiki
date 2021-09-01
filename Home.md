@@ -1,4 +1,4 @@
-  - [ ] Connexion
+  - [x] Connexion
       - [x] Ajout d'un niveau de permission à la table
       - [x] Ajout d'un object user à express + types
       - [x] Ajout d'un objet user à socket.io + types
@@ -9,7 +9,7 @@
       - [x] Gérer les teams correctement
           - [x] Design de la page de connexion
           - [x] Seeding
-      - [ ] Envoyer les events de changement de permission
+      - [x] Envoyer les events de changement de permission
       - [x] Grand refactor des types et des fichiers
   - [ ] Messenger
       - [ ] Ajouter les rooms
