@@ -29,7 +29,8 @@
       - [ ] Route chat seulement
       - [ ] Route jeu seulement
       - [ ] Tag une personne
-          - [ ] Highlight quand on se fait tag
+          - [x] Highlight quand on se fait tag
+          - [ ] Autocomplétion
   - [ ] Quizz
       - [ ] Schéma
           - [ ] Réponses aléatoires
