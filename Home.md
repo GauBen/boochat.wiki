@@ -6,7 +6,7 @@
           - [x] Conserver le user en ram et checker les permissions à chaque requête
           - [x] Lorsqu'un user est mis à jour, enlever tous ses event listeners, et les remettre
       - [x] Panneau admin: afficher le nombre et la liste des personnes connectées
-      - [ ] Gérer les teams correctement
+      - [x] Gérer les teams correctement
           - [x] Design de la page de connexion
           - [x] Seeding
       - [ ] Envoyer les events de changement de permission
