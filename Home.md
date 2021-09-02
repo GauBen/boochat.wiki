@@ -17,7 +17,7 @@
       - [x] Afficher la mod view si les permissions sont ok
       - [x] Accepter deux types de message
       - [ ] Logging
-      - [ ] Afficher les teams et les id INP-net
+      - [x] Afficher les teams et les id INP-net
       - [x] Mod events
       - [ ] Commandes
           - [ ] ban def et ban temp
