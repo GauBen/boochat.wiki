@@ -14,15 +14,15 @@
   - [ ] Messenger
       - [x] Ajouter les rooms
       - [x] Ajouter les différents types de message
-      - [ ] Afficher la mod view si les permissions sont ok
-      - [ ] Accepter deux types de message
+      - [x] Afficher la mod view si les permissions sont ok
+      - [x] Accepter deux types de message
       - [ ] Logging
       - [ ] Afficher les teams et les id INP-net
-      - [ ] Mod events
+      - [x] Mod events
       - [ ] Commandes
           - [ ] ban def et ban temp
           - [ ] whisper
-      - [ ] Cooldown
+      - [x] Cooldown
       - [ ] Design
       - [ ] Factoriser avec l'écran du boo
       - [ ] Composant chat+télécommand
@@ -31,6 +31,7 @@
       - [ ] Tag une personne
           - [x] Highlight quand on se fait tag
           - [ ] Autocomplétion
+      - [ ] Nettoyage du code
   - [ ] Quizz
       - [ ] Schéma
           - [ ] Réponses aléatoires
