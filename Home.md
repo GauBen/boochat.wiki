@@ -16,21 +16,21 @@
       - [x] Ajouter les différents types de message
       - [x] Afficher la mod view si les permissions sont ok
       - [x] Accepter deux types de message
-      - [ ] Logging
       - [x] Afficher les teams et les id INP-net
       - [x] Mod events
       - [ ] Commandes
           - [ ] ban def et ban temp
           - [ ] whisper
       - [x] Cooldown
-      - [ ] Design
+      - [x] Design
+      - [x] Route chat seulement
+      - [ ] Logging
       - [ ] Factoriser avec l'écran du boo
       - [ ] Composant chat+télécommand
-      - [ ] Route chat seulement
       - [ ] Route jeu seulement
-      - [ ] Tag une personne
+      - [x] Tag une personne
           - [x] Highlight quand on se fait tag
-          - [ ] Autocomplétion
+          - [x] Autocomplétion (
       - [ ] Nettoyage du code
   - [ ] Quizz
       - [ ] Schéma
